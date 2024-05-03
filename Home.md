@@ -1,3 +1,5 @@
+*This is just a sketchpad with ideas, so far*
+
 # An information-preserving, schema-less encoding of RDF in Property Graphs.
 
 Several methods have been suggested to map RDF graphs to Property Graphs (Matsumoto et al 2018, Angleset al. 2020 ...).
