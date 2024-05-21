@@ -30,6 +30,7 @@ A :D       # RDF type as node label (multiple allowed)
   E: "H"    # additional property without language tag
 ~~~
 
+
 ~~~
 A :D       # RDF type as node label (multiple allowed)
   E: "F"   # data type limited to PG data types
@@ -37,11 +38,16 @@ A :D       # RDF type as node label (multiple allowed)
 ~~~
 
 ~~~
+A :D       # RDF type as node label (multiple allowed)
+  E: "F"   # data type limited to PG data types
+  E: "H"   # literal without language tag
+  E@: "I"  # language tag(s) as additional property  
+~~~
+
+~~~
 A -> ? value:"F" type:"G"  # values as nodes: required more nodes
 A -> ? value:"H" lang:"I"
 ~~~
-
-
 
 ## References
 
